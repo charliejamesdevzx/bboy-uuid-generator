@@ -1,0 +1,44 @@
+{
+  "name": "bboy-uuid-generator",
+  "version": "1.0.0",
+  "description": "Generate, validate and inspect RFC 9562 UUIDs (v4, v5 and v7) from the command line or JavaScript.",
+  "keywords": [
+    "uuid",
+    "uuidv4",
+    "uuidv7",
+    "rfc9562",
+    "cli"
+  ],
+  "license": "MIT",
+  "author": "CHARLIE JAMES",
+  "type": "module",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/charliejamesdevzx/bboy-uuid-generator.git"
+  },
+  "bugs": "https://github.com/charliejamesdevzx/bboy-uuid-generator/issues",
+  "bin": {
+    "bboy-uuid-generator": "bin/cli.js"
+  },
+  "exports": "./src/index.js",
+  "files": [
+    "bin",
+    "src"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "lint": "biome check --error-on-warnings .",
+    "format": "biome check --write .",
+    "typecheck": "tsc",
+    "test": "node --test 'test/**/*.test.js'",
+    "check": "npm run lint && npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "^2.6.11",
+    "@types/node": "^22.20.8",
+    "typescript": "^7.0.2"
+  }
+}
